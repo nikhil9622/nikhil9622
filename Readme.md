@@ -1,63 +1,132 @@
-# 👋 Hi, I'm B. Nikhil Chandan
 
-🔐 Passionate about **AI in Cybersecurity**, **Drug Response Prediction**, and **Real-World Impact Projects**  
-📍 Based in India | 📬 [9704689622](tel:+919704689622)
+# Hi, I'm Nikhil Chandan 👋
 
----
 
-## 🚀 About Me
 
-I’m a developer and research enthusiast working at the intersection of **AI**, **healthcare**, and **cybersecurity**. I love building intelligent systems that solve real-world problems — from predicting how cancer cells respond to drugs to simulating phishing attacks and securing networks through anomaly detection.
+I build AI-powered applications, multi-agent systems, and secure backend architectures.
 
----
+My work focuses on turning LLM capabilities into practical products through agent orchestration, RAG pipelines, API engineering, and security-aware system design.
 
-## 🔧 Tech Stack
-
-- **Languages**: Python, Java, C, Bash
-- **AI/ML**: TensorFlow, PyTorch, Keras, Scikit-learn
-- **Cybersecurity**: Nmap, Wireshark, Burp Suite, Metasploit
-- **Tools**: Git, Docker, VS Code, Jupyter
-- **Frameworks**: Flask, FastAPI
-- **Databases**: MySQL, SQLite, Firebase
+- 🔭 Building AI agents and intelligent automation systems
+- 🤖 Working with LLMs, LangGraph, RAG, MCP and AI APIs
+- 🛡️ Interested in AI Security and intelligent threat detection
+- ☁️ AWS Certified Cloud Practitioner
+- ☁️ AWS Certified Solutions Architect – Associate
+- 📄 Published research in deep learning and cybersecurity
 
 ---
 
-## 🧠 Projects & Research
+## 🚀 Featured Projects
 
-### 🧬 [Cancer Drug Response Prediction using AINN](https://github.com/nikhil9622/Cancer-Drug-Response-Prediction-Using-AINN)  
-Predicting cancer drug response using CNN + RNN hybrid models trained on GDSC and GENIE datasets.
+### 1. SigmaEpoch
+AI-powered Sales CRM with agentic workflows, RAG, lead intelligence, and security controls.
 
-### 🛡️ LogSHIELD: Real-Time Anomaly Detection  
-Graph-based deep learning engine for detecting cyber anomalies from system and network logs.
+- AI agents for lead management and follow-ups
+- Claude API and n8n workflows
+- Company knowledge retrieval using RAG
+- Security filters, IAM/RBAC and prompt-injection protection
 
-### 🎯 Phishing Email Detection System  
-AI-powered system that classifies emails as phishing or benign using NLP and deep learning.
+[Live Website](https://www.sigmaepoch.com)
+
+### 2. MCP-SOC
+AI-powered Security Operations Center using multi-agent workflows and MCP.
+
+- Five specialized security agents
+- Threat correlation and forensic investigation
+- MITRE ATT&CK mapping
+- FastAPI, MongoDB, Redis and AWS integrations
+- Automated threat response workflows
+
+[Live Demo](https://www.mcpsoc.dev) · [Source Code](https://github.com/nikhil9622/mcp-soc)
+
+### 3. ZERA
+Multi-agent vulnerability analysis and security assessment platform.
+
+- FastAPI and LangGraph
+- Quantized LLaMA model
+- Vulnerability analysis and MITRE mapping
+
+[Source Code](https://github.com/nikhil9622/ZERA-Chatbot)
+
+### 4. Cancer Drug Response Prediction
+Deep learning system for predicting cancer drug responses.
+
+- CNN and LSTM-based architecture
+- GDSC and GENIE datasets
+- Python and deep learning
+
+[Source Code](https://github.com/nikhil9622/Cancer-Drug-Response-Prediction-Using-AINN)
 
 ---
 
-## 📊 GitHub Stats
+## 🛠️ Technical Skills
 
-![Nikhil's GitHub Stats](https://github-readme-stats.vercel.app/api?username=nikhil9622&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nikhil9622&layout=compact&theme=radical)
+**Languages**
+Python · TypeScript · JavaScript
 
----
+**AI & LLM Engineering**
+LangChain · LangGraph · RAG · MCP · LLM APIs · AI Agents
 
-## 🏆 Achievements
+**Backend Engineering**
+FastAPI · Node.js · REST APIs
 
-- 🏅 Finalist - Internal Hackathons (CyberSec & Healthcare domains)
-- 🎓 Completed National Training Program with **Wipro & Corizo**
-- 📜 Published Research (In Progress) on **Drug Response Prediction with Deep Learning**
+**Infrastructure & Data**
+AWS · Docker · MongoDB · Redis · Git
 
----
+**Cybersecurity**
+Wireshark · Splunk · Microsoft Sentinel · KQL · MITRE ATT&CK · Sigma · Burp Suite
 
-## 🌐 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhil-chandan-belide-7b2535253/)  
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nikhil9622)  
-📧 **Email**: belidenikhilchandan@gmail.com 
-📱 **Phone**: +91-9704689622
+**AI Observability**
+LangSmith · LLM Evaluation
 
 ---
 
-> “I don’t just write code, I solve problems that matter.”
+## 💼 Experience
 
+**Nokia | NOC Fault Management**
+
+Completed professional experience at Nokia Chennai GDC.
+
+*Add verified employment dates and 2–3 accurate responsibility statements here.*
+
+---
+
+## 📚 Research & Publications
+
+**Attention-Driven BiLSTM with DeepLift Explanations for Robust Cloud-Based DDoS Detection**
+
+IEEE ESIC 2026
+
+[Read Publication](https://doi.org/10.1109/ESIC68176.2026.11496116)
+
+**Dimoria Speaks…**
+
+SSRN / ICSRF 2025
+
+[View SSRN Abstract](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5760082)
+
+---
+
+## 🎓 Education
+
+B.Tech – Computer Science and Engineering (Cyber Security)
+
+Amrita Vishwa Vidyapeetham
+
+---
+
+## 🏅 Certifications
+
+- AWS Certified Cloud Practitioner
+- AWS Certified Solutions Architect – Associate
+
+---
+
+## 🤝 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/nikhil-chandan-belide-7b2535253/)
+- [Portfolio](https://nikhil-chandan-portfolio.netlify.app)
+- [GitHub](https://github.com/nikhil9622)
+- [Email](mailto:nikhilchandanbelide@gmail.com)
+
+I'm interested in opportunities across AI Engineering, Generative AI, LLM Engineering, and AI Security.
