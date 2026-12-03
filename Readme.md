@@ -87,7 +87,7 @@ LangSmith · LLM Evaluation
 
 Completed professional experience at Nokia Chennai GDC.
 
-*Add verified employment dates and 2–3 accurate responsibility statements here.*
+june - oct 2026
 
 ---
 
